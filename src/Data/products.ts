@@ -1,0 +1,15 @@
+export const products: Record<string, string[]> = {
+  "tech-savvy": ["Smartwatch", "Wireless Earbuds", "Fitness Tracker", "Smart Speaker", "Tablet"],
+  "fitness": ["Yoga Mat", "Dumbbells", "Protein Powder", "Resistance Bands", "Water Bottle"],
+  "budget-conscious": ["Discounted Gadgets", "Coupon Deals", "Sale Items", "Generic Brands", "Bulk Purchases"],
+  "foodie": ["Kitchen Gadgets", "Gourmet Sauces", "Subscription Food Box", "Specialty Spices", "Artisan Coffee"],
+  "middle-income": ["Affordable Home Appliances", "Cooking Kits", "Mid-range Electronics", "Quality Basics", "Value Bundles"],
+  "cooking": ["Recipe Books", "Spice Sets", "Non-stick Pans", "Chef's Knife", "Mixing Bowls"],
+  "luxury-seeker": ["Designer Bag", "Luxury Perfume", "Premium Shoes", "Silk Scarves", "High-end Jewelry"],
+  "fashion": ["Trendy Clothes", "Stylish Accessories", "Sneakers", "Designer Sunglasses", "Statement Jewelry"],
+  "urban lifestyle": ["Smart Home Devices", "Electric Scooter", "Premium Coffee", "Minimalist Furniture", "City Bike"],
+  "gamer": ["Gaming Console", "Gaming Chair", "VR Headset", "Mechanical Keyboard", "Gaming Monitor"],
+  "mid-income": ["Quality Appliances", "Comfortable Furniture", "Reliable Electronics", "Home Essentials", "Travel Gear"],
+  "electronics": ["Bluetooth Speaker", "Laptop", "Smartphone", "Headphones", "Power Bank"],
+  "student": ["Study Supplies", "Instant Meals", "Budget Laptop", "Textbooks", "Dorm Essentials"],
+};
